@@ -1,0 +1,8 @@
+/target/
+/h2/
+/src/main/java/org/apache/
+.project
+.classpath
+.settings
+.DS_Store
+*.swp
